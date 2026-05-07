@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivani | Java Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            // Initialize EmailJS with your Public Key
+            // You will need to replace 'YOUR_PUBLIC_KEY' with your actual EmailJS public key
+            emailjs.init("YOUR_PUBLIC_KEY");
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">SHIVANI NIDIGONDA</a>
+
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certificates" class="nav-link">Certifications</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link contact-btn">Contact Me</a></li>
+            </ul>
+
+            <div class="nav-btns">
+                <i class="fas fa-moon change-theme" id="theme-button"></i>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Shivani</h1>
+                <h2 class="role">Java Full Stack Developer</h2>
+                <p class="description">
+                    Passionate about building robust backend systems and stunning frontend interfaces.
+                    Specializing in Java, Spring Boot, and Modern Web Technologies.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/shivani-nidigonda" target="_blank" title="LinkedIn Profile"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/shivaninidigonda-code" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:nidigondashivani@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <!-- Placeholder for user image, using a gradient placeholder for now -->
+                    <img src="assets/img/profile-new.jpg" alt="Shivani" class="profile-img">
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-arrow-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Developing Solutions with Passion</h3>
+                    <p>
+                        I am a dedicated software developer with a strong foundation in Object-Oriented Programming and
+                        Web Development.
+                        My journey involves mastering complex backend architectures with <strong>Java Spring
+                            Boot</strong> while crafting
+                        intuitive user experiences with <strong>HTML, CSS, and React</strong>.
+                    </p>
+                    <p>
+                        I love solving problems and constantly learning new technologies to stay ahead in the
+                        ever-evolving tech landscape.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: nidigondashivani@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+
+                <!-- Java Core -->
+                <div class="skill-card">
+                    <h3>Java Core</h3>
+                    <div class="skill-carousel-container">
+                        <div class="skill-carousel">
+                            <!-- Original Set -->
+                            <i class="fab fa-java skill-icon" data-name="Java"></i>
+                            <i class="fas fa-cubes skill-icon" data-name="OOPs Concepts"></i>
+                            <i class="fas fa-layer-group skill-icon" data-name="Collections"></i>
+                            <i class="fas fa-bug skill-icon" data-name="Exception Handling"></i>
+                            <i class="fas fa-project-diagram skill-icon" data-name="Multithreading"></i>
+                            <!-- Duplicate Set for Loop -->
+                            <i class="fab fa-java skill-icon" data-name="Java"></i>
+                            <i class="fas fa-cubes skill-icon" data-name="OOPs Concepts"></i>
+                            <i class="fas fa-layer-group skill-icon" data-name="Collections"></i>
+                            <i class="fas fa-bug skill-icon" data-name="Exception Handling"></i>
+                            <i class="fas fa-project-diagram skill-icon" data-name="Multithreading"></i>
+                        </div>
+                    </div>
+                    <p class="selected-skill-name">Click an icon...</p>
+                </div>
+
+                <!-- Java Advanced -->
+                <div class="skill-card">
+                    <h3>Java Backend</h3>
+                    <div class="skill-carousel-container">
+                        <div class="skill-carousel">
+                            <!-- Original Set -->
+                            <i class="fas fa-server skill-icon" data-name="Servlets & JSP"></i>
+                            <i class="fas fa-leaf skill-icon" data-name="Spring Boot"></i>
+                            <i class="fas fa-database skill-icon" data-name="Database Management"></i>
+                            <i class="fas fa-exchange-alt skill-icon" data-name="RESTful APIs"></i>
+                            <i class="fas fa-code skill-icon" data-name="Microservices"></i>
+                            <!-- Duplicate Set -->
+                            <i class="fas fa-server skill-icon" data-name="Servlets & JSP"></i>
+                            <i class="fas fa-leaf skill-icon" data-name="Spring Boot"></i>
+                            <i class="fas fa-database skill-icon" data-name="Database Management"></i>
+                            <i class="fas fa-exchange-alt skill-icon" data-name="RESTful APIs"></i>
+                            <i class="fas fa-code skill-icon" data-name="Microservices"></i>
+                        </div>
+                    </div>
+                    <p class="selected-skill-name">Click an icon...</p>
+                </div>
+
+                <!-- Web Frontend -->
+                <div class="skill-card">
+                    <h3>Web Frontend</h3>
+                    <div class="skill-carousel-container">
+                        <div class="skill-carousel">
+                            <!-- Original Set -->
+                            <i class="fab fa-html5 skill-icon" data-name="HTML5"></i>
+                            <i class="fab fa-css3-alt skill-icon" data-name="CSS3"></i>
+                            <i class="fab fa-js skill-icon" data-name="JavaScript"></i>
+                            <i class="fab fa-react skill-icon" data-name="ReactJS"></i>
+                            <i class="fab fa-node skill-icon" data-name="Node.js"></i>
+                            <!-- Duplicate Set -->
+                            <i class="fab fa-html5 skill-icon" data-name="HTML5"></i>
+                            <i class="fab fa-css3-alt skill-icon" data-name="CSS3"></i>
+                            <i class="fab fa-js skill-icon" data-name="JavaScript"></i>
+                            <i class="fab fa-react skill-icon" data-name="ReactJS"></i>
+                            <i class="fab fa-node skill-icon" data-name="Node.js"></i>
+                        </div>
+                    </div>
+                    <p class="selected-skill-name">Click an icon...</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certificates-grid">
+                <!-- Certificate 1 -->
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Java Full Stack</h3>
+                    <p class="cert-issuer">Melamtech</p>
+                    <span class="cert-date">2026</span>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h3>Web Development Bootcamp</h3>
+                    <p class="cert-issuer">freecodecamp</p>
+                    <span class="cert-date">2024</span>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-medal"></i></div>
+                    <h3>React JS Advanced</h3>
+                    <p class="cert-issuer">HackerRank</p>
+                    <span class="cert-date">2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+
+
+                <!-- Project 1 -->
+                <div class="project-card" data-title="Asset Management System"
+                    data-github="https://github.com/shivaninidigonda-code"
+                    data-linkedin="https://www.linkedin.com/in/shivani-nidigonda">
+                    <div class="project-img-wrapper">
+                        <img src="assets/img/asset-management.png" alt="Asset Management System" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Asset Management System</h3>
+                        <p class="project-tech">Java, Servlet, MVC</p>
+                        <p class="project-desc">A comprehensive system for tracking and managing organizational assets
+                            using the MVC architecture for clean separation of concerns.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-title="Employee Management"
+                    data-github="https://github.com/nidigondashivani-code/Spring_Employee_Mangement"
+                    data-linkedin="https://www.linkedin.com/in/shivani-nidigonda">
+                    <div class="project-img-wrapper">
+                        <img src="assets/img/student-management.png" alt="Employee Management" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3> Employee Management</h3>
+                        <p class="project-tech">Spring Boot, Java</p>
+                        <p class="project-desc">A robust backend application built with Spring Boot to handle record
+                            keeping, scheduling, and management of employees.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-title="Personal Portfolio"
+                    data-github="https://github.com/shivaninidigonda-code"
+                    data-linkedin="https://www.linkedin.com/in/shivani-nidigonda">
+                    <div class="project-img-wrapper">
+                        <img src="assets/img/portfolio-project.png" alt="Personal Portfolio" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio</h3>
+                        <p class="project-tech">HTML, CSS, JavaScript</p>
+                        <p class="project-desc">You are looking at it! A responsive, premium-styled portfolio website
+                            featuring dark mode aesthetics and smooth animations.</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-title="Food Ordering System"
+                    data-github="https://github.com/shivaninidigonda-code"
+                    data-linkedin="https://www.linkedin.com/in/shivani-nidigonda">
+                    <div class="project-img-wrapper">
+                        <img src="assets/img/food-ordering.png" alt="Food Ordering System" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Food Ordering System</h3>
+                        <p class="project-tech">Java, JSP</p>
+                        <p class="project-desc">A web-based food ordering platform allowing users to browse menus, place
+                            orders, and track deliveries using Java Server Pages.</p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-title="Vehicle Parking System"
+                    data-github="https://github.com/shivaninidigonda-code"
+                    data-linkedin="https://www.linkedin.com/in/shivani-nidigonda">
+                    <div class="project-img-wrapper">
+                        <img src="assets/img/vehicle-parking.png" alt="Vehicle Parking System" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Vehicle Parking System</h3>
+                        <p class="project-tech">Java, CUI</p>
+                        <p class="project-desc">A Console User Interface (CUI) application for managing parking slots,
+                            vehicle entry/exit, and fee calculation.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2022 - 2026</span>
+                        <h3>Bachelor of Technology (B.Tech)</h3>
+                        <p class="school">Christu Jyothi Institute Of Technology and Science</p>
+                        <p>Specialization in Computer Science and Engineering. Graduated with honors.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2020 - 2022</span>
+                        <h3>Higher Secondary Education</h3>
+                        <p class="school">ABV Junior College</p>
+                        <p>Completed major in Physics, Chemistry, and Mathematics.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2019</span>
+                        <h3>Secondary School Certificate</h3>
+                        <p class="school">St.Mary's High School</p>
+                        <p>Foundation schooling completion.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Don't like forms? Send me an email. 👋</p>
+                    <div class="contact-links">
+                        <a href="mailto:your_email@example.com" class="link-item">
+                            <i class="fas fa-arrow-right"></i> nidigondashivani@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="user_name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="user_email" placeholder="john@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" name="user_mobile" placeholder="+91 98765 43210" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <p id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Shivani. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-project-title">Project Title</h3>
+            <p>Check this project on:</p>
+            <div class="modal-buttons">
+                <a href="#" id="modal-github" target="_blank" class="modal-btn github">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="#" id="modal-linkedin" target="_blank" class="modal-btn linkedin">
+                    <i class="fab fa-linkedin-in"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
